@@ -32,6 +32,11 @@ Built from scratch: the data model, the workflow engine, access control, and the
 
 ## Stack
 
-Laravel · Livewire · Octane · Tailwind CSS · ApexCharts
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Cphp%2Ctailwind&theme=dark">
+  <img src="https://skillicons.dev/icons?i=laravel%2Cphp%2Ctailwind&theme=light" alt="Laravel, PHP, Tailwind CSS">
+</picture>
+
+<sub>Also: Livewire, Octane, ApexCharts</sub>
 
 > Source code is private and owned by the client. This repository is a project overview.
