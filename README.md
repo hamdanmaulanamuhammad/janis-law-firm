@@ -2,7 +2,16 @@
 
 Internal case management system for a law firm, from the first client intake through litigation and closing.
 
-![Janis Law Firm](assets/preview.png)
+![Janis Law Firm dashboard](assets/preview.png)
+
+<details>
+<summary>More screenshots</summary>
+
+![Case Kanban board](assets/kanban.png)
+
+![Login page](assets/login.png)
+
+</details>
 
 **Role** Fullstack Developer · **Company** ShidiqCorp · **Status** In progress
 
